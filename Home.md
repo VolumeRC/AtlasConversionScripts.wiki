@@ -8,10 +8,10 @@ This repository contains some scripts to help converting a 3D volume texture int
 Scripts
 --------
 The scripts are dependant on the input volume data type.
-*	Converting a PNG image folder
-*	Converting a DICOM image folder
-*	Converting a RAW image folder 
-*	Converting your own data type
+*	[Converting a PNG image folder](convertingPNG)
+*	[Converting a DICOM image folder](convertingDICOM)
+*	[Converting a RAW image folder](convertingRAW) 
+*	[Converting your own data type](convertingMyData)
 
 Related Publication
 -------------------
