@@ -6,12 +6,14 @@ Loading the _X3DOM_ framework
 -----------------------------
 You can use the latest version of __X3DOM__ from _x3dom.org_. It is also mandatory to load the _volume rendering component_. An example HTML header to load the latest version is as follows:
 
+```html
 	<head> 
         <title>My first X3DOM page</title> 			
         <script type='text/javascript' src='http://www.x3dom.org/download/dev/x3dom.js'> </script>
         <script type='text/javascript' src='http://www.x3dom.org/download/dev/components/VolumeRendering.js'> </script> 
         <link rel='stylesheet' type='text/css' href='http://www.x3dom.org/download/x3dom.css'></link> 
     </head> 
+```
 
 More info about X3DOM on [docs.x3dom.org](http://doc.x3dom.org).
 
@@ -25,34 +27,37 @@ Example output of an `atlasDim.txt` file:
 
 The first two values indicate the number of slices on X and Y axis and the third parameter represents the total number of slices. Taking this values into account an __ImageTextureAtlas__ is defined as follows:
 
-	<ImageTextureAtlas containerField='voxels' url='[url to your atlas]' numberOfSlices='97' slicesOverX='10' slicesOverY='10'></ImageTextureAtlas>
-
+```html
+<ImageTextureAtlas containerField='voxels' url='[url to your atlas]' numberOfSlices='97' slicesOverX='10' slicesOverY='10'></ImageTextureAtlas>
+```
 
 Basic Scene Declaration
 -----------------------
 A basic volume rendering scene is pretty straightforward to declare. You can use the following as a boilerplate for your scene:
 
-	<html>
-		<head>
-			<title>My first Volume Rendering page</title> 			
-			<script type='text/javascript' src='http://www.x3dom.org/download/dev/x3dom.js'> </script>
-			<script type='text/javascript' src='http://www.x3dom.org/download/dev/components/VolumeRendering.js'> </script> 
-			<link rel='stylesheet' type='text/css' href='http://www.x3dom.org/download/x3dom.css'></link> 
-    	</head>
-		<body>
-			<X3D showStat='false' showLog='false' width='500px' height='500px'>
-				<Scene>
-					<Background DEF='BG' skyColor='1 1 1' transparency='0'></Background> 
-					<Viewpoint description='Default' zNear='0.0001' zFar='100'></Viewpoint>
-					<Transform>
-						<VolumeData id='volume' dimensions='4.0 4.0 4.0'>
-							<ImageTextureAtlas containerField='voxels' url='[url to your atlas]' numberOfSlices='97' slicesOverX='10' slicesOverY='10'></ImageTextureAtlas>
-							<OpacityMapVolumeStyle lightFactor='1.0' opacityFactor='10.0'></OpacityMapVolumeStyle>
-						</VolumeData>
-					</Transform>
-				</Scene>
-			</X3D>
-		</body>
-	</html>
+```html
+<html>
+	<head>
+		<title>My first Volume Rendering page</title> 			
+		<script type='text/javascript' src='http://www.x3dom.org/download/dev/x3dom.js'> </script>
+		<script type='text/javascript' src='http://www.x3dom.org/download/dev/components/VolumeRendering.js'> </script> 
+		<link rel='stylesheet' type='text/css' href='http://www.x3dom.org/download/x3dom.css'></link> 
+	</head>
+	<body>
+		<X3D showStat='false' showLog='false' width='500px' height='500px'>
+			<Scene>
+				<Background DEF='BG' skyColor='1 1 1' transparency='0'></Background> 
+				<Viewpoint description='Default' zNear='0.0001' zFar='100'></Viewpoint>
+				<Transform>
+					<VolumeData id='volume' dimensions='4.0 4.0 4.0'>
+						<ImageTextureAtlas containerField='voxels' url='[url to your atlas]' numberOfSlices='97' slicesOverX='10' slicesOverY='10'></ImageTextureAtlas>
+						<OpacityMapVolumeStyle lightFactor='1.0' opacityFactor='10.0'></OpacityMapVolumeStyle>
+					</VolumeData>
+				</Transform>
+			</Scene>
+		</X3D>
+	</body>
+</html>
+```
 
 Do not forget to access your __HTML page__ and __atlas__ from a web server.
