@@ -11,15 +11,17 @@ Prerequisites
 -------------
 To convert your file(s) some modfications are required in the script. The `loadMyData`function must be redefined to support your own data type. 
 
-	def loadMyData(filename):
-		myImageSize = (32, 32)
-		im = Image.new("L", myImageSize)
-		putpix = im.im.putpixel
-		for y in range(myImageSize[1]):
-			for x in range(myImageSize[0]):
-				val = 0 #... here get the value from your file (make sure that 0 <= val <= 255 )
-				putpix((x,y), val)
-		return im
+```python
+def loadMyData(filename):
+	myImageSize = (32, 32)
+	im = Image.new("L", myImageSize)
+	putpix = im.im.putpixel
+	for y in range(myImageSize[1]):
+		for x in range(myImageSize[0]):
+			val = 0 #... here get the value from your file (make sure that 0 <= val <= 255 )
+			putpix((x,y), val)
+	return im
+```
 
 Usage
 ------
