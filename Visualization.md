@@ -7,12 +7,12 @@ Loading the _X3DOM_ framework
 You can use the latest version of __X3DOM__ from _x3dom.org_. It is also mandatory to load the _volume rendering component_. An example HTML header is as follows:
 
 ```html
-	<head> 
-        <title>My first X3DOM page</title> 			
-        <script type='text/javascript' src='http://www.x3dom.org/download/dev/x3dom.js'> </script>
-        <script type='text/javascript' src='http://www.x3dom.org/download/dev/components/VolumeRendering.js'> </script> 
-        <link rel='stylesheet' type='text/css' href='http://www.x3dom.org/download/x3dom.css'></link> 
-    </head> 
+<head> 
+    <title>My first X3DOM page</title> 			
+    <script type='text/javascript' src='http://www.x3dom.org/download/dev/x3dom.js'> </script>
+    <script type='text/javascript' src='http://www.x3dom.org/download/dev/components/VolumeRendering.js'> </script> 
+    <link rel='stylesheet' type='text/css' href='http://www.x3dom.org/download/x3dom.css'></link> 
+</head> 
 ```
 
 More info about X3DOM on [doc.x3dom.org](http://doc.x3dom.org).
