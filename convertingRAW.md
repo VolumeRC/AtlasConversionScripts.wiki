@@ -6,6 +6,8 @@ Required packages
 -----------------
 The script requires the following python packages:
 - [PIL](http://www.pythonware.com/products/pil)
+- [NumPy](http://numpy.scipy.org)
+- [ndimage, misc](http://scipy.org) from SciPy library
 
 Prerequisites
 -------------
@@ -13,6 +15,6 @@ To convert the RAW images some modfications are required to the script. The `siz
 
 Usage
 ------
-The script takes two input argments. The input folder with the images to be converted and the output file name where the atlas will be stored.
+The script takes two input arguments. The `<InputFolder>` with the images to be converted and the `<OutputFileName>` where the atlas will be stored.
 
 	python convertRAW.py <InputFolder> <OutputFileName>

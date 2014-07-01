@@ -6,10 +6,12 @@ Required packages
 -----------------
 The script requires the following python packages:
 - [PIL](http://www.pythonware.com/products/pil)
+- [NumPy](http://numpy.scipy.org)
+- [ndimage, misc](http://scipy.org) from SciPy library
 
 Prerequisites
 -------------
-To convert your file(s) some modfications are required in the script. The `loadMyData`function must be redefined to support your own data type. 
+To convert your file(s) some modifications are required in the script. The `loadMyData`function must be redefined to support your own data type. 
 
 ```python
 def loadMyData(filename):
@@ -25,6 +27,6 @@ def loadMyData(filename):
 
 Usage
 ------
-The script takes two input argments. The input folder with the file(s) to be converted and the output file name where the atlas will be stored.
+The script takes two input arguments. The `<InputFolder>` with the file(s) to be converted and the `<OutputFileName>` where the atlas will be stored.
 
 	python convertMyData.py <InputFolder> <OutputFileName>

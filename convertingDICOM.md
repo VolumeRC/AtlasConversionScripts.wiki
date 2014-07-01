@@ -9,8 +9,11 @@ The script requires the following python packages:
 - [pydicom](http://code.google.com/p/pydicom)
 - [numpy](http://numpy.scipy.org)
 
+Optionally, to also generate a gradient atlas:
+- [ndimage, misc](http://scipy.org) from SciPy library
+
 Usage
 ------
-The script takes two input argments. The input folder with the images to be converted and the output file name where the atlas will be stored.
+The script takes two input arguments. The `<InputFolder>` with the images to be converted and the `<OutputFileName>` where the atlas will be stored.
 
 	python convertDICOM.py <InputFolder> <OutputFileName>

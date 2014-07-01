@@ -1,6 +1,7 @@
 * [[Home]]
- - [Converting a PNG image folder](convertingPNG)
- - [Converting a DICOM image folder](convertingDICOM)
- - [Converting a RAW image folder](convertingRAW)
- - [Converting your own data type](convertingMyData)
+ - [PNG image folder](convertingPNG)
+ - [DICOM image folder](convertingDICOM)
+ - [RAW image folder](convertingRAW)
+ - [NRRD file](convertingNRRD)
+ - [Own data type](convertingMyData)
 * [[Visualization]]
