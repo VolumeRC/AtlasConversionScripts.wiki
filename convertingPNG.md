@@ -15,10 +15,12 @@ Optionally, to also generate a gradient atlas:
 
 Usage
 -----
-The script takes two input arguments. The `<InputFolder>` with the images to be converted and the `<OutputFileName>` where the atlas will be stored.
+The script takes two input arguments. The `<InputFolder>` with the images to be converted and the `<OutputFileName>` where the atlas will be stored. The `--gradient` option must be specified to compute the gradient atlas, otherwise it will not be computed. 
 
-    python convertPNG.py <InputFolder> <OutputFileName>
+    python convertPNG.py <InputFolder> <OutputFileName> --gradient
 
-In addition, the script accepts two more optional arguments to assist with the resize of the input images, before computing the atlas. This is only needed to make calculations faster or for machines which do not have enough memory.
+The script accepts some additional optional arguments. To assist with the resize of the input images, before computing the atlas you can specify the desired size.
 
-    python convertPNG.py <InputFolder> <OutputFileName> [width] [height]
+    python convertPNG.py <InputFolder> <OutputFileName> --resize X Y
+
+This is only needed to make calculations faster or for machines which do not have enough memory. For more usage information use the `--help` argument.
